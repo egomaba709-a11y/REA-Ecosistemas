@@ -1,0 +1,1168 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260506193308O061IC</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260506193308OJ5F25</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>SdA: Exploradores de Ecosistemas</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Elena Gómez Abarca</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Este ExeLearning es el producto final realizado por Elena Gómez Abarca, como actividad final del curso Competencia Digital Docente Nivel B2 ofertado por la Junta de Andalucía. En él aparecen las diferentes tareas llevadas a cabo a lo largo de los 8 módulos que componen el curso </value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1778088701057</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mouc3qet-cvx9qzm0y</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>SdA: Exploradores de Ecosistemas</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>SdA: Exploradores de Ecosistemas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>SdA: Exploradores de Ecosistemas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>SdA: Exploradores de Ecosistemas</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mouc3qet-cvx9qzm0y</odePageId>
+      <odeBlockId>block-1778004904826-25c58wk2p</odeBlockId>
+      <blockName>¿Qué es Exploradores de Ecosistemas?</blockName>
+      <iconName>technology</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mouc3qet-cvx9qzm0y</odePageId>
+          <odeBlockId>block-1778004904826-25c58wk2p</odeBlockId>
+          <odeIdeviceId>idevice-1778004904821-o3118zogn</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">Exploradores de Ecosistemas es una Situación de Aprendizaje (SdA) que se ha diseñado como Producto Final dentro del curso de Competencia Digital Docente Nivel B2 ofertado por la Junta de Andalucía para el profesorado. </p>
+<figure class="exe-figure position-center" style="width: 395px;"><img src="{{context_path}}/content/resources/Imagen ecosistema.jpg" width="395" height="385" alt="<a href=" https:="" www="" magnific="" com="" es="" vector-gratis="" planeta-verde-arboles-rios_182672741="" htm="" from_element="cross_selling__vector"" imagen="" de="" brgfx="" en="" a="" />
+<figcaption class="figcaption"><span class="author">Imagen de brgfx en Magnific</span>. <span class="license"><span class="sep">(</span><a href="http://creativecommons.org/licenses/" class="license" target="_blank" rel="noopener">CC BY</a><span class="sep">)</span></span></figcaption>
+</figure>
+<p style="text-align: justify;">En este ExeLearning encontrarás todas las tareas que se han llevado a cabo a lo largo de los diferentes módulos. Todas ellas se han realizado teniendo presentes los objetivos a alcanzar con la SdA y teniendo en cuenta el uso y la aplicación de las TIC en el desarrollo de las mismas. </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778004904821-o3118zogn","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">Exploradores de Ecosistemas es una Situación de Aprendizaje (SdA) que se ha diseñado como Producto Final dentro del curso de Competencia Digital Docente Nivel B2 ofertado por la Junta de Andalucía para el profesorado. </p>\n<figure class=\"exe-figure position-center\" style=\"width: 395px;\"><img src=\"{{context_path}}/content/resources/Imagen ecosistema.jpg\" width=\"395\" height=\"385\" alt=\"<a href=\" https:=\"\" www=\"\" magnific=\"\" com=\"\" es=\"\" vector-gratis=\"\" planeta-verde-arboles-rios_182672741=\"\" htm=\"\" from_element=\"cross_selling__vector\"\" imagen=\"\" de=\"\" brgfx=\"\" en=\"\" a=\"\" />\n<figcaption class=\"figcaption\"><span class=\"author\">Imagen de brgfx en Magnific</span>. <span class=\"license\"><span class=\"sep\">(</span><a href=\"http://creativecommons.org/licenses/\" class=\"license\" target=\"_blank\" rel=\"noopener\">CC BY</a><span class=\"sep\">)</span></span></figcaption>\n</figure>\n<p style=\"text-align: justify;\">En este ExeLearning encontrarás todas las tareas que se han llevado a cabo a lo largo de los diferentes módulos. Todas ellas se han realizado teniendo presentes los objetivos a alcanzar con la SdA y teniendo en cuenta el uso y la aplicación de las TIC en el desarrollo de las mismas. </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mouc3qeu-6wr96eo2l</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>1. Presentación y descripción del proyecto</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. Presentación y descripción del proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. Presentación y descripción del proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>1. Presentación y descripción del proyecto</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mouc3qeu-6wr96eo2l</odePageId>
+      <odeBlockId>block-1778006303215-guhs4n8gi</odeBlockId>
+      <blockName>Exploradores de Ecosistemas</blockName>
+      <iconName>info</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mouc3qeu-6wr96eo2l</odePageId>
+          <odeBlockId>block-1778006303215-guhs4n8gi</odeBlockId>
+          <odeIdeviceId>idevice-1778006303214-dgovax5sg</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">En el siguiente enlace podéis consultar toda la información referida a la SdA Exploradores de Ecosistemas: </p>
+<ul style="text-align: justify;">
+<li>Centro de interés.</li>
+<li>Nivel al que va dirigido</li>
+<li>Temporalización</li>
+<li>Materias implicadas</li>
+<li>Idioma</li>
+<li>Descripción general de los aprendizajes que se quieren conseguir en el alumnado</li>
+<li>Justificación del poyecto</li>
+</ul>
+<p style="text-align: justify;"><br /></p>
+<p style="text-align: justify;"><a href="https://docs.google.com/document/d/1w5oMlfrdpBmTXoQxnZT5tHAChQNKHh8jozWY9kcJHOw/edit?usp=sharing" title="Presentación del proyecto">Consulta la presentación del proyecto aquí</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778006303214-dgovax5sg","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">En el siguiente enlace podéis consultar toda la información referida a la SdA Exploradores de Ecosistemas: </p>\n<ul style=\"text-align: justify;\">\n<li>Centro de interés.</li>\n<li>Nivel al que va dirigido</li>\n<li>Temporalización</li>\n<li>Materias implicadas</li>\n<li>Idioma</li>\n<li>Descripción general de los aprendizajes que se quieren conseguir en el alumnado</li>\n<li>Justificación del poyecto</li>\n</ul>\n<p style=\"text-align: justify;\"><br /></p>\n<p style=\"text-align: justify;\"><a href=\"https://docs.google.com/document/d/1w5oMlfrdpBmTXoQxnZT5tHAChQNKHh8jozWY9kcJHOw/edit?usp=sharing\" title=\"Presentación del proyecto\">Consulta la presentación del proyecto aquí</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mouc3qeu-rpf7y421e</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>2. Licencias y seguridad</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. Licencias y seguridad</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. Licencias y seguridad</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>2. Licencias y seguridad</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mouc3qeu-rpf7y421e</odePageId>
+      <odeBlockId>block-1778006880123-7w91ohpkb</odeBlockId>
+      <blockName>Consulta la infografía para saber más sobre la Seguridad y Licencias en la web</blockName>
+      <iconName>interactive</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mouc3qeu-rpf7y421e</odePageId>
+          <odeBlockId>block-1778006880123-7w91ohpkb</odeBlockId>
+          <odeIdeviceId>idevice-1778006880122-ee4llfy8j</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">En la infografía que podrás consultar a continuación se recogen indicaciones fundamentales sobre la protección de datos y garantías de derechos digitales que los alumnos deben conocer. </p>
+<p style="text-align: justify;"><a href="https://canva.link/b31e81dderofejq" title="">Consulta la infografía aquí</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778006880122-ee4llfy8j","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">En la infografía que podrás consultar a continuación se recogen indicaciones fundamentales sobre la protección de datos y garantías de derechos digitales que los alumnos deben conocer. </p>\n<p style=\"text-align: justify;\"><a href=\"https://canva.link/b31e81dderofejq\" title=\"\">Consulta la infografía aquí</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mouc3qev-3q58dz7cc</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>3. Descripción del producto final</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. Descripción del producto final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. Descripción del producto final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>3. Descripción del producto final</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mouc3qev-3q58dz7cc</odePageId>
+      <odeBlockId>block-1778007408528-uj3229iqs</odeBlockId>
+      <blockName>¿Cuál será nuestro producto final?</blockName>
+      <iconName>info</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mouc3qev-3q58dz7cc</odePageId>
+          <odeBlockId>block-1778007408528-uj3229iqs</odeBlockId>
+          <odeIdeviceId>idevice-1778007408525-xiu6k141a</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">Antes de exponer cuáles son las herramientas que he elegido para que los alumnos lleven a cabo el producto final, expongo un resumen del proyecto que quiero llevar a cabo. Lo he denominado"Exploradores de ecosistemas" y esta diseñado para poder llevarlo a cabo con alumnos de 1º ESO, y ademas de en la asignatura de Biología y Geología está ideado para llevarlo a cabo de manera trasversal con la asignatura de computación y robótica, ademas de con Educación Plástica. El proyecto final constará de varias partes, pero las principales serán la realización de una presentación explicativa de un Ecosistema de la Biosfera, que acompañaran con un pequeño juego interactivo y con un diorama que represente el ecosistema seleccionado.</p>
+<p style="text-align: justify;">Para la presentación he pensado que la herramienta idónea sería Canva. Principalmente por la edad de mi alumnado (12-13 años) y la experiencia previa que tienen de la herramienta. Se trata de una herramienta sencilla e intuitiva, que tienen mucha variedad de plantillas e imágenes, que pueden llevar con la guía de los docentes a obtener resultados muy motivadores para los alumnos. En el centro ademas contamos con tablet y ordenadores, ademas de las pizarras digitales interactivas, que proporcionan el soporte necesario para que puedan realizar el trabajo en el aula y que los resultados puedan mostrarse en el aula. </p>
+<p style="text-align: justify;">Para complementar este trabajo los alumnos realizarán utilizando la herramienta Sratch un pequeño juego interactivo, que muestre las relaciones ínter e intraespeíficas del ecosistema. Esta herramienta permite programar juegos sencillos e interactivos, y que con la ayuda de los docentes de la asignatura de computación y robótica, muestren de una manera divertida esta parte de los ecosistemas (por ejemplo, un pequeño juego donde el león debe alcanzar a la gacela para conseguir los puntos). </p>
+<p style="text-align: justify;">Espero que os parezca interesante la idea, estoy abierta a todas las aportaciones que os parezcan interesantes y que puedan complementar el proyecto. </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778007408525-xiu6k141a","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">Antes de exponer cuáles son las herramientas que he elegido para que los alumnos lleven a cabo el producto final, expongo un resumen del proyecto que quiero llevar a cabo. Lo he denominado\"Exploradores de ecosistemas\" y esta diseñado para poder llevarlo a cabo con alumnos de 1º ESO, y ademas de en la asignatura de Biología y Geología está ideado para llevarlo a cabo de manera trasversal con la asignatura de computación y robótica, ademas de con Educación Plástica. El proyecto final constará de varias partes, pero las principales serán la realización de una presentación explicativa de un Ecosistema de la Biosfera, que acompañaran con un pequeño juego interactivo y con un diorama que represente el ecosistema seleccionado.</p>\n<p style=\"text-align: justify;\">Para la presentación he pensado que la herramienta idónea sería Canva. Principalmente por la edad de mi alumnado (12-13 años) y la experiencia previa que tienen de la herramienta. Se trata de una herramienta sencilla e intuitiva, que tienen mucha variedad de plantillas e imágenes, que pueden llevar con la guía de los docentes a obtener resultados muy motivadores para los alumnos. En el centro ademas contamos con tablet y ordenadores, ademas de las pizarras digitales interactivas, que proporcionan el soporte necesario para que puedan realizar el trabajo en el aula y que los resultados puedan mostrarse en el aula. </p>\n<p style=\"text-align: justify;\">Para complementar este trabajo los alumnos realizarán utilizando la herramienta Sratch un pequeño juego interactivo, que muestre las relaciones ínter e intraespeíficas del ecosistema. Esta herramienta permite programar juegos sencillos e interactivos, y que con la ayuda de los docentes de la asignatura de computación y robótica, muestren de una manera divertida esta parte de los ecosistemas (por ejemplo, un pequeño juego donde el león debe alcanzar a la gacela para conseguir los puntos). </p>\n<p style=\"text-align: justify;\">Espero que os parezca interesante la idea, estoy abierta a todas las aportaciones que os parezcan interesantes y que puedan complementar el proyecto. </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mouc3qev-ifign4e8d</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>4. Herramientas para la organización y la gestión de la información</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4. Herramientas para la organización y la gestión de la información</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4. Herramientas para la organización y la gestión de la información</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>4. Herramientas para la organización y la gestión de la información</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mouc3qev-ifign4e8d</odePageId>
+      <odeBlockId>block-1778008095543-0nplzn7kj</odeBlockId>
+      <blockName>Curación de contenidos</blockName>
+      <iconName>observe</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mouc3qev-ifign4e8d</odePageId>
+          <odeBlockId>block-1778008095543-0nplzn7kj</odeBlockId>
+          <odeIdeviceId>idevice-1778008095539-wqgpx0av5</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">Dentro de la tarea 5.1 del curso de Competencia Digital Docente Nivel B2, se nos requirió que se elaboraran, pensando en las necesidades de información de los alumnos y profesores, dos herramientas de curación de contenidos.  Se presentan a continuación en bloques diferenciados</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778008095539-wqgpx0av5","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">Dentro de la tarea 5.1 del curso de Competencia Digital Docente Nivel B2, se nos requirió que se elaboraran, pensando en las necesidades de información de los alumnos y profesores, dos herramientas de curación de contenidos.  Se presentan a continuación en bloques diferenciados</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mouc3qev-bbjtjoukq</odePageId>
+  <odeParentPageId>page-mouc3qev-ifign4e8d</odeParentPageId>
+  <pageName>4.1. Herramientas para el alumnado</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4.1. Herramientas para el alumnado</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4.1. Herramientas para el alumnado</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mouc3qev-bbjtjoukq</odePageId>
+      <odeBlockId>block-1778008539620-9n8g74u6c</odeBlockId>
+      <blockName>Padlet para el alumnado</blockName>
+      <iconName>interactive</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mouc3qev-bbjtjoukq</odePageId>
+          <odeBlockId>block-1778008539620-9n8g74u6c</odeBlockId>
+          <odeIdeviceId>idevice-1778008539614-yu7gdgihc</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">Con Padlet, he elaborado una pizarra virtual interactiva donde he organizado la información que los alumnos deben conocer para poder realizar las diferentes tareas y productos finales que se les requieren como parte de la SdA Exploradores de Ecosistemas. </p>
+<p style="text-align: justify;"><a href="https://padlet.com/egomaba709/exploradores-de-ecosistemas-nfuhg2782xhfzise" title="">Consulta aquí el Padlet</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778008539614-yu7gdgihc","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">Con Padlet, he elaborado una pizarra virtual interactiva donde he organizado la información que los alumnos deben conocer para poder realizar las diferentes tareas y productos finales que se les requieren como parte de la SdA Exploradores de Ecosistemas. </p>\n<p style=\"text-align: justify;\"><a href=\"https://padlet.com/egomaba709/exploradores-de-ecosistemas-nfuhg2782xhfzise\" title=\"\">Consulta aquí el Padlet</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mouc3qev-hydlkbinh</odePageId>
+  <odeParentPageId>page-mouc3qev-ifign4e8d</odeParentPageId>
+  <pageName>4.2. Herramientas para el profesorado</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4.2. Herramientas para el profesorado</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4.2. Herramientas para el profesorado</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mouc3qev-hydlkbinh</odePageId>
+      <odeBlockId>block-1778008734351-aemqk9jwm</odeBlockId>
+      <blockName>Symbaloo para profesores</blockName>
+      <iconName>interactive</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mouc3qev-hydlkbinh</odePageId>
+          <odeBlockId>block-1778008734351-aemqk9jwm</odeBlockId>
+          <odeIdeviceId>idevice-1778008734349-nekz6shq0</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">Como parte de la tarea se requirió realizar una segunda curación de contenidos, consistente en hacer una recopilación de aquellas herramientas más útiles para la llevar a cabo la tarea docente en el aula. Para ellos he generado un escritorio virtual con Symbaloo, donde aparecen diferentes apps, herramientas, enlaces y documentos, organizados por grupos.</p>
+<p><a href="https://www.symbaloo.com/shared/AAAAAacVk-4AA41-5EMfpw==" title="">Consulta el contenido aquí</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778008734349-nekz6shq0","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">Como parte de la tarea se requirió realizar una segunda curación de contenidos, consistente en hacer una recopilación de aquellas herramientas más útiles para la llevar a cabo la tarea docente en el aula. Para ellos he generado un escritorio virtual con Symbaloo, donde aparecen diferentes apps, herramientas, enlaces y documentos, organizados por grupos.</p>\n<p><a href=\"https://www.symbaloo.com/shared/AAAAAacVk-4AA41-5EMfpw==\" title=\"\">Consulta el contenido aquí</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mouc3qew-loq4iwez0</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>5. Línea temporal</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>5. Línea temporal</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>5. Línea temporal</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mouc3qew-loq4iwez0</odePageId>
+      <odeBlockId>block-1778009276657-55dafn7g1</odeBlockId>
+      <blockName>¿Qué, cuándo y cómo? Nuestra línea temporal</blockName>
+      <iconName>roadmap</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mouc3qew-loq4iwez0</odePageId>
+          <odeBlockId>block-1778009276657-55dafn7g1</odeBlockId>
+          <odeIdeviceId>idevice-1778009276653-ild1h48uc</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">Se presenta en la siguiente infografía la Línea Temporal de la SdA Exploradores de Ecosistemas, donde de un sólo vistazo se podrán conocer las diferentes tareas, su temporalización y el agrupamiento de los alumnos para llevar a cabo dichas tareas. </p>
+<p style="text-align: justify;"><a href="https://canva.link/52ry2fy1pe7dja2" title="">Consulta la infografía aquí</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778009276653-ild1h48uc","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">Se presenta en la siguiente infografía la Línea Temporal de la SdA Exploradores de Ecosistemas, donde de un sólo vistazo se podrán conocer las diferentes tareas, su temporalización y el agrupamiento de los alumnos para llevar a cabo dichas tareas. </p>\n<p style=\"text-align: justify;\"><a href=\"https://canva.link/52ry2fy1pe7dja2\" title=\"\">Consulta la infografía aquí</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mouc3qew-78y77eya8</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>6. Guía didáctica</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>6. Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>6. Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mouc3qew-78y77eya8</odePageId>
+      <odeBlockId>block-1778009986579-xncqqvb6b</odeBlockId>
+      <blockName>Asociamos a nuestras tareas criterios de evaluación</blockName>
+      <iconName>info</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mouc3qew-78y77eya8</odePageId>
+          <odeBlockId>block-1778009986579-xncqqvb6b</odeBlockId>
+          <odeIdeviceId>idevice-1778009986547-lzyqdidii</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><embed width="800" height="400" src="{{context_path}}/content/resources/Guía didáctica.pdf" type="application/pdf"></embed><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778009986547-lzyqdidii","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><embed width=\"800\" height=\"400\" src=\"{{context_path}}/content/resources/Guía didáctica.pdf\" type=\"application/pdf\"></embed><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mouc3qew-9hmkoplxb</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>7. Instrumentos de evaluación</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>7. Instrumentos de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>7. Instrumentos de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mouc3qew-9hmkoplxb</odePageId>
+      <odeBlockId>block-1778010484994-5jfygo8x5</odeBlockId>
+      <blockName>¿Cómo se evalúa la SdA?</blockName>
+      <iconName>interactive</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mouc3qew-9hmkoplxb</odePageId>
+          <odeBlockId>block-1778010484994-5jfygo8x5</odeBlockId>
+          <odeIdeviceId>idevice-1778010484990-loatkyeit</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">Se adjunta a continuación una presentación realizada con Canva donde se han desarrollado dos de los instrumentos de evaluación que se utilizarán para evaluar dos de las tareas de los alumnos, una lista de cotejo y una rúbrica de evaluación. </p>
+<p style="text-align: justify;"><a href="https://canva.link/jp322v9ma7r0wpl" title="">Consulta el texto completo aquí</a></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778010484990-loatkyeit","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">Se adjunta a continuación una presentación realizada con Canva donde se han desarrollado dos de los instrumentos de evaluación que se utilizarán para evaluar dos de las tareas de los alumnos, una lista de cotejo y una rúbrica de evaluación. </p>\n<p style=\"text-align: justify;\"><a href=\"https://canva.link/jp322v9ma7r0wpl\" title=\"\">Consulta el texto completo aquí</a></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mouc3qew-p75x7e1f4</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>8. Créditos</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>8. Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>8. Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mouc3qew-p75x7e1f4</odePageId>
+      <odeBlockId>block-1778011024387-kw6bi0jje</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName>download</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mouc3qew-p75x7e1f4</odePageId>
+          <odeBlockId>block-1778011024387-kw6bi0jje</odeBlockId>
+          <odeIdeviceId>idevice-1778011024384-tfyzzh2xf</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">SdA: Exploradores de Ecosistemas</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked" style="text-align: justify;"><span class="exe-prop-description">Este ExeLearning es el producto final realizado por Elena Gómez Abarca, como actividad final del curso Competencia Digital Docente Nivel B2 ofertado por la Junta de Andalucía. En él aparecen las diferentes tareas llevadas a cabo a lo largo de los 8 módulos que componen el curso </span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">Elena Gómez Abarca</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
